@@ -5,7 +5,11 @@ body{
     display: flex;
     flex-direction: column;
     justify-content: space-between;
+    
 
+}
+p{
+    margin: 0;
 }
 
 .content{
@@ -38,7 +42,7 @@ body{
     
 }
 
-.header-links, .hero-subtext{
+.header-links, .hero-subtext, .action-text{
     font-size: 18px; 
     color: #E5E7EB;
     display: flex;
@@ -51,7 +55,7 @@ ul{
     padding: 0;
 }
 
-.logo{
+.logo, .action-title{
     font-size: 24px;
     color: #F9FAF8;
     font-weight: 600;
@@ -109,7 +113,7 @@ button{
     padding: 28px 10px;
 }
 
-.footer, .quote, .info, .blue-box{
+.footer, .quote, .info, .action-box{
     display: flex;
     flex-direction: column;
     align-items: center;
@@ -168,5 +172,42 @@ button{
     max-width: 150px;
 }
 
+.blue-box{
+    box-sizing: border-box;
+    background-color: #3882F6;
+    padding: 30px 100px;
+    border-radius: 8px;
+    width: 980px;
+    /*align-self: stretch;*/
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    margin-top: 100px;
+    margin-bottom: 100px;
+    
+    
+}
+
+.action-title{
+    margin: 0;
+    
+}
+
+.blue-box-button{
+    border: 2px solid white;
+}
+
+.content2{
+    /*background-color: green;*/
+    /*width: 800px;*/
+    /*height: 100px;*/
+    padding: 0px 10px;
+    max-width: 1000px;
+    
+    flex: 1;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+}
 
 
