@@ -8,6 +8,17 @@ body{
 
 }
 
+.content{
+    /*background-color: green;*/
+    /*width: 800px;*/
+    /*height: 100px;*/
+    padding: 0px 10px;
+    max-width: 1000px;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+}
+
 .hero{
     background-color: #1F2937;
     /*width: 100vw;*/
@@ -17,16 +28,7 @@ body{
     
 }
 
-.content{
-    background-color: green;
-    /*width: 800px;*/
-    /*height: 100px;*/
-    padding: 0px 10px;
-    max-width: 1000px;
-    display: flex;
-    flex-direction: column;
-    align-items: center;
-}
+
 
 .hero-main{
     font-size: 48px;
@@ -109,6 +111,25 @@ button{
     display: flex;
     flex-direction: column;
     align-items: center;
+}
+
+.content.content-quote{
+    max-width: 850px;
+    padding-top: 100px;
+    padding-bottom: 100px;
+}
+
+.quote-text{
+    font-size: 36px;
+    color: #1F2937;
+    font-weight: 300;
+}
+.quote-citation{
+    color: #1F2937;
+    font-weight: 600;
+    font-size: 20px;
+    align-self: flex-end;
+    padding-right: 20px;
 }
 
 
